@@ -22,7 +22,7 @@ export function LocalePicker(props: LocalePickerProps): React.JSX.Element {
     <div className="flex gap-2">
       {LOCALES.map((l) => (
         <button
-          className={`flex w-full items-center gap-2 rounded-md border bg-white/30 px-3 py-2 text-left text-sm hover:bg-white/50 ${l.value === props.locale ? "text-primary bg-white/80 font-semibold" : ""}`}
+          className={`flex w-full items-center gap-2 rounded-md border bg-white/30 px-3 py-2 text-left text-sm hover:bg-white/50 ${l.value === props.locale ? "bg-white/80 font-semibold" : ""}`}
           onClick={() => pick(l.value)}
         >
           <span className="leading-none">{l.flag}</span>
